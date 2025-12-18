@@ -1,0 +1,160 @@
+body {
+    padding-left: 5%;
+    padding-right: 5%;
+    font-family: "Ubuntu", sans-serif;
+}
+
+.navigation {
+    float: right;
+    word-spacing: 10px;
+    margin-top: 2%;
+}
+
+.btn {
+    text-align: center;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    box-shadow: 0 0 20px #eee;
+    border-radius: 5px;
+    background-image: linear-gradient(to right, #003CC5 0%, #0B63F6 51%, #003CC5 100%);
+    padding: 10px;
+}
+
+.btn:hover {
+    background-position: right center;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    display: flex;
+    width: 450px;
+    padding-left: 15%;
+    padding-top: 15%;
+}
+
+h2 {
+    padding-top: 15%;
+}
+
+.mtext {
+    display: flex;
+    width: 45%;
+}
+
+.mtext2 {
+    padding-top: 17%;
+    display: flex;
+    width: 45%;
+    float: right;
+    padding-bottom: 6%;
+}
+
+.text3 {
+    display: flex;
+    float: left;
+    padding-right: 400px;
+}
+
+.img1 {
+    padding-top: 9%;
+    padding-left: 40px;
+    float: left;
+}
+
+img {
+    width: 500px;
+    height: auto;
+    padding: 3px;
+    border-radius: 13px;
+}
+
+.gallery {
+    display: flex;
+    padding-top: 9%;
+    overflow-x: scroll;
+}
+
+.stonks {
+    padding-left: 25%;
+}
+
+.hehe {
+    display: flex;
+    float: right;
+}
+
+.hetext {
+    padding: 15% 15%;
+}
+
+.fragment {
+    padding-left: 6%;
+}
+
+.f-item {
+    padding-bottom: 50px;
+    display: flex;
+}
+
+.f-text {
+    padding: 6%;
+    float: right;
+    display: flex;
+    
+}
+
+.ist {
+    padding-top: 10%;
+}
+
+.ubuntu-light {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.ubuntu-regular {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ubuntu-medium {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ubuntu-bold {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.ubuntu-light-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.ubuntu-regular-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.ubuntu-medium-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.ubuntu-bold-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
